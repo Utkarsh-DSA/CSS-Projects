@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #000;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+span {
+    color: #ff3c00;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar ul li a:hover {
+    color: #ff3c00;
+}
+
+
+.home {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48")
+    center/cover;
+}
+
+.home-content h1 {
+    font-size: 55px;
+}
+
+.home-content h2 {
+    margin: 10px 0;
+}
+
+.home-content p {
+    margin: 20px 0;
+    max-width: 450px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff3c00;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+.services {
+    padding: 70px 8%;
+    background: #1b1b1b;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #292929;
+    padding: 35px 20px;
+    width: 280px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #ff3c00;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+
+.plans {
+    padding: 70px 8%;
+}
+
+.plan-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.plan-card {
+    background: #292929;
+    width: 260px;
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid #ff3c00;
+    border-radius: 10px;
+}
+
+.plan-card h3 {
+    color: #ff3c00;
+    margin-bottom: 20px;
+}
+
+.plan-card h2 {
+    color: white;
+}
+
+.plan-card p {
+    margin: 15px 0;
+}
+
+
+.contact {
+    background: #1b1b1b;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+
+footer {
+    text-align: center;
+    background: #000;
+    padding: 20px;
+}
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+}
